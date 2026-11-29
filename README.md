@@ -81,7 +81,7 @@ You can also use the **Add Songs** option to import individual audio files.
 - The application does not provide music streaming services.
 
 ## Project Purpose
-
+ 
 MYVINYL STUDIO was created to make digital music listening feel more personal and immersive. By combining the nostalgic appearance of vinyl records with customizable features and local music playback, it offers an alternative listening experience for people who enjoy collecting and organizing their own music.
 
 ---
